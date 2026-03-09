@@ -1,0 +1,83 @@
+├── Entrance Lobby
+ ├── Main Hallway
+ │   ├── Lockers
+ │   ├── Classroom A
+ │   ├── Classroom B
+ │   ├── Library
+ │   └── Cafeteria
+ │
+ ├── Gym
+ │   ├── Basketball court
+ │   ├── Bleachers
+ │   └── Locker rooms
+ │
+ └── Second Floor
+     ├── Science lab
+     ├── Computer room
+     └── Officesfunction createLockerRow(x,z,count){
+ for(let i=0;i<count;i++){
+  let locker = new THREE.Mesh(
+   new THREE.BoxGeometry(1,2,1),
+   new THREE.MeshStandardMaterial({color:0x2f6cff})
+  )
+  locker.position.set(x+i*1.2,1,z)
+  scene.add(locker)
+ }
+}for each city block
+    generate building
+    random height
+    random color
+    random windowsfor(let i=0;i<300;i++){
+ createBuilding(
+  random(-3000,3000),
+  random(-3000,3000),
+  randomHeight()
+ )
+}GREEN → YELLOW → REDif(lightTimer > 10) state = "yellow"
+if(lightTimer > 12) state = "red"
+if(lightTimer > 22) state = "green"if(light == RED)
+   car.stop()car.speed += throttle * 0.03
+car.speed *= 0.97
+
+car.rotation.y += steering * car.speed * 0.04
+
+car.position.x -= Math.sin(car.rotation.y) * car.speed
+car.position.z -= Math.cos(car.rotation.y) * car.speedPATROL
+INVESTIGATE
+CHASE
+ARRESTif(playerWantedLevel > 0){
+ police.state = "chase"
+}PATROL
+SEARCH
+ATTACK
+TAKE COVER
+FLANK
+RETREATEnemy A suppresses player
+Enemy B flanks
+Enemy C guards exitplayer = green
+enemy = red
+police = blue
+mission = yellowsunrise
+day
+sunset
+nightsunrise
+day
+sunset
+nightCLEAR
+CLOUDY
+RAIN
+STORM
+FOGlet rain = new THREE.Points(
+ rainGeometry,
+ rainMaterial
+)Pistol
+Rifle
+Shotgun
+Sniper
+Rocket launcherlet inventory = [
+ {name:"Pistol", ammo:120},
+ {name:"Rifle", ammo:240},
+ {name:"Shotgun", ammo:40}
+]press 1 → pistol
+press 2 → rifle
+press 3 → shotgun
